@@ -30,7 +30,7 @@ export default function RapidLaserTextureScannerModel9500() {
       {/* Images */}
       <div className='mt-4 w-full h-[300px] md:h-[600px] relative'>
         <Image
-          src='/images/LaserTextureScanner9500ProductImage.jpg'
+          src='/images/LaserTextureScanner9500ProductImage-2.jpg'
           fill
           alt='Laser Texture Scanner 9500'
           className='w-full object-cover'
@@ -68,13 +68,13 @@ export default function RapidLaserTextureScannerModel9500() {
         </p>
 
         <div className='flex flex-col md:flex-row mt-8 gap-4'>
-          <PhotoWithCaption
+          {/* <PhotoWithCaption
             image='/images/9500InUse.jpg'
             alt='Laser Texture Scanner 9500 In Operation'
             caption='9500 In Operation'
-          />
+          /> */}
           <PhotoWithCaption
-            image='/images/9500FrontView.jpg'
+            image='/images/LaserTextureScanner9500FrontView2.jpg'
             alt='Laser Texture Scanner 9500 Front View'
             caption='9500 Front View'
           />

@@ -64,7 +64,7 @@ export default function ProductGrid() {
 
       <ProductGridItem
         href='/products/laser-texture-scanner-model-9500'
-        src='/images/RapidTextureScannerProductGrid.jpg'
+        src='/images/RapidTextureScannerProductGrid-2.jpg'
         alt='Rapid Texture Scanner'
         title='Rapid Texture Scanner'
         subTitle='Model 9500'
