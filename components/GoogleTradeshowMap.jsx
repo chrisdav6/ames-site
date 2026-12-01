@@ -131,10 +131,6 @@ import Image from 'next/image';
       lat: 35.13012,
       lng: -106.562464,
     },
-  */
-
-export default function GoogleTradeshowMap() {
-  const [shows, setShows] = useState([
     {
       imgUrl: '/images/mn-logo.png',
       name: '2026 Minnesota Asphalt Conference',
@@ -146,6 +142,10 @@ export default function GoogleTradeshowMap() {
       lat: 44.727331,
       lng: -93.442685,
     },
+  */
+
+export default function GoogleTradeshowMap() {
+  const [shows, setShows] = useState([
     {
       imgUrl: '/images/wisconsin-asphalt-logo.png',
       name: 'WAPA 67th Annual Conference',
@@ -313,8 +313,8 @@ export default function GoogleTradeshowMap() {
       cityState: 'La Quinta, CA',
       date: 'November 16-19, 2027',
       url: 'https://calcima.org/events/EventDetails.aspx?id=2085045&group=',
-      lat: 33.641853, 
-      lng: -116.254380,
+      lat: 33.641853,
+      lng: -116.25438,
     },
     {
       imgUrl: '/images/conexpo-logo.png',

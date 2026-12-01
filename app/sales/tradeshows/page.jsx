@@ -162,7 +162,6 @@ export default function Tradeshows() {
             linkedInURL='https://www.linkedin.com/company/asphalt-pavement-association-of-new-mexico'
             hr={true}
           />
-          */}
 
           <TradeshowCard
             date='November 30 - December 1, 2026'
@@ -177,6 +176,8 @@ export default function Tradeshows() {
             linkedInURL='https://www.linkedin.com/company/minnesota-asphalt-pavement-association'
             hr={true}
           />
+          */}
+
           <TradeshowCard
             date='December 1 - 2, 2026'
             img='/images/wisconsin-asphalt-logo.png'
