@@ -176,8 +176,6 @@ export default function Tradeshows() {
             linkedInURL='https://www.linkedin.com/company/minnesota-asphalt-pavement-association'
             hr={true}
           />
-          */}
-
           <TradeshowCard
             date='December 1 - 2, 2026'
             img='/images/wisconsin-asphalt-logo.png'
@@ -202,6 +200,8 @@ export default function Tradeshows() {
             youtubeURL='https://www.youtube.com/concretepavements'
             hr={true}
           />
+          */}
+
           <TradeshowCard
             date='December 9 - 11, 2026'
             img='/images/apai2025.png'

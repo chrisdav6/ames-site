@@ -142,10 +142,6 @@ import Image from 'next/image';
       lat: 44.727331,
       lng: -93.442685,
     },
-  */
-
-export default function GoogleTradeshowMap() {
-  const [shows, setShows] = useState([
     {
       imgUrl: '/images/wisconsin-asphalt-logo.png',
       name: 'WAPA 67th Annual Conference',
@@ -166,6 +162,10 @@ export default function GoogleTradeshowMap() {
       lat: 27.034598,
       lng: -80.18235,
     },
+  */
+
+export default function GoogleTradeshowMap() {
+  const [shows, setShows] = useState([
     {
       imgUrl: '/images/apai2025.png',
       name: 'APAI Winter Conference and Expo',
