@@ -162,6 +162,16 @@ import Image from 'next/image';
       lat: 27.034598,
       lng: -80.18235,
     },
+    {
+      imgUrl: '/images/ohio-logo.png',
+      name: 'Ohio Asphalt Expo',
+      booth: '',
+      cityState: 'Columbus, OH',
+      date: 'March 2-3, 2027',
+      url: 'https://www.flexiblepavements.org/OhioAsphaltExpo',
+      lat: 40.139683,
+      lng: -82.976837,
+    },
   */
 
 export default function GoogleTradeshowMap() {
@@ -205,16 +215,6 @@ export default function GoogleTradeshowMap() {
       url: 'https://www.pa-asphalt.org/events/papa-events/papa-main-events/188-2027-67th-annual-papa-conference',
       lat: 40.285737,
       lng: -76.334034,
-    },
-    {
-      imgUrl: '/images/ohio-logo.png',
-      name: 'Ohio Asphalt Expo',
-      booth: '',
-      cityState: 'Columbus, OH',
-      date: 'March 2-3, 2027',
-      url: 'https://www.flexiblepavements.org/OhioAsphaltExpo',
-      lat: 40.139683,
-      lng: -82.976837,
     },
     {
       imgUrl: '/images/paiky-logo.png',
